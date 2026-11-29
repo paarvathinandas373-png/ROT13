@@ -42,9 +42,3 @@ Congratulations! Your answer is correct
 - `ord()` and `chr()`
 - `random.choice()`
 - `input()` and `break`
-
-## Possible Improvements
-
-- Attempt counter
-- Limited lives
-- Hints
